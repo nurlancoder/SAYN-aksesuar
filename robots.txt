@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sayn-aksesuar.vercel.app/sitemap.xml
