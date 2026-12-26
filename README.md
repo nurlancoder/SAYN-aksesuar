@@ -10,7 +10,7 @@ Bu, mənim şəxsi biznesim olan **SAYN Aksesuar**-ın rəsmi kataloq saytıdır
 Bakı və Sumqayıt üzrə pulsuz 24 saatlıq çatdırılma, 12 ay zəmanət və Instagram
 üzərindən sifariş modeli ilə fəaliyyət göstərir.
 
-[![Website](https://img.shields.io/badge/Website-Canlı-00d4aa?style=flat-square)](https://sayn-aksesuar.vercel.app)
+[![Website](https://img.shields.io/badge/Website-Canlı-00d4aa?style=flat-square)](https://sayn-store.vercel.app)
 [![Instagram](https://img.shields.io/badge/Instagram-@sayn__aksesuar-e1306c?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/sayn_aksesuar)
 [![TikTok](https://img.shields.io/badge/TikTok-@sayn__aksesuar-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@sayn_aksesuar)
 [![Status](https://img.shields.io/badge/Status-Aktiv-d4a843?style=flat-square)]()
@@ -35,7 +35,7 @@ sayt üzərində deyil, birbaşa Instagram DM vasitəsilə qəbul olunur.
 | 🛡️ **Zəmanət** | 12 ay rəsmi zəmanət |
 | 📦 **Sifariş üsulu** | Instagram DM (`@sayn_aksesuar`) |
 | ⭐ **Reytinq** | 4.8 / 5 |
-| 🌍 **Sayt** | [sayn-aksesuar.vercel.app](https://sayn-aksesuar.vercel.app) |
+| 🌍 **Sayt** | [sayn-store.vercel.app](https://sayn-store.vercel.app) |
 
 ---
 
@@ -116,7 +116,7 @@ razılaşması imkanı yaradır.
 
 - 📷 Instagram: [@sayn_aksesuar](https://www.instagram.com/sayn_aksesuar)
 - 🎵 TikTok: [@sayn_aksesuar](https://www.tiktok.com/@sayn_aksesuar)
-- 🌐 Sayt: [sayn-aksesuar.vercel.app](https://sayn-aksesuar.vercel.app)
+- 🌐 Sayt: [sayn-store.vercel.app](https://sayn-store.vercel.app)
 
 ---
 
